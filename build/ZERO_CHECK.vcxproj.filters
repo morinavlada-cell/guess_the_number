@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Vlada\Desktop\guess_the_number\build\CMakeFiles\6dea36bfca1a26ec9bc91acbe37fadbf\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{598D37AA-4414-3ECE-8C46-6AD11E18D2B2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+^C:\USERS\VLADA\DESKTOP\GUESS_THE_NUMBER\BUILD\CMAKEFILES\6DEA36BFCA1A26EC9BC91ACBE37FADBF\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Vlada/Desktop/guess_the_number -BC:/Users/Vlada/Desktop/guess_the_number/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Vlada/Desktop/guess_the_number/build/03.homework.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,7 @@
+C:/Users/Vlada/Desktop/guess_the_number/build/CMakeFiles/check_value.dir
+C:/Users/Vlada/Desktop/guess_the_number/build/CMakeFiles/random_value.dir
+C:/Users/Vlada/Desktop/guess_the_number/build/CMakeFiles/high_scores.dir
+C:/Users/Vlada/Desktop/guess_the_number/build/CMakeFiles/argument.dir
+C:/Users/Vlada/Desktop/guess_the_number/build/CMakeFiles/guess_the_number.dir
+C:/Users/Vlada/Desktop/guess_the_number/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Vlada/Desktop/guess_the_number/build/CMakeFiles/ZERO_CHECK.dir
